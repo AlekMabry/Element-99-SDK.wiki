@@ -1,10 +1,10 @@
 Welcome to the Element-99-SDK wiki!
 
 The Element 99 Engine supports:
-    -External Maps. Unlike other GM:S 3D engines.
-        -Maps stored in easy-to-read JSON format.
-        -Scripts are also stored in JSON/INI files for easy modding.
-        -External Textures and Models can be used. Just about every resource in the game is loaded from a folder rather than being packed into the .exe. This makes Modability, Custom Maps, and allows for custom map editing. softwares to be used.
+    * -External Maps. Unlike other GM:S 3D engines.
+        * -Maps stored in easy-to-read JSON format.
+*         -Scripts are also stored in JSON/INI files for easy modding.
+*         -External Textures and Models can be used. Just about every resource in the game is loaded from a folder rather than being packed into the .exe. This makes Modability, Custom Maps, and allows for custom map editing. softwares to be used.
     -AABB Collision Detection.
     -Quake/Source movement mechanics, allowing for bunnyhopping, strafing, and rocket jumping.
     -Graphics:
