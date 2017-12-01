@@ -2,6 +2,7 @@ By default GameMaker uses individual variables for x,y,z, ect. It would be much 
 
 The engine uses an array for vec3's with the x in position 0, y in position 1, and z in position 2. To make code easier to read, I added various functions that do calculations on these "vec3" (and a few "vec2") arrays:
 
+```javascript
 vec3mag(vec3 vector); //Returns a scalar of the magnitude of a vec3
 
 vec2mag(vec2 vector); //Returns a scalar of the magnitude of a vec2
@@ -19,3 +20,4 @@ vec3norm(vec3 vector); //Returns normalised vec3 vector
 pointToPlaneBool(vec3 planePoint, vec3 normal, vec3 point); //Returns a boolean, true if point is in front of plane
 
 pointToPlaneDistance(vec3 planePoint, vec3 normal, vec3 point); //Returns scalar of distance from point to plane
+```
